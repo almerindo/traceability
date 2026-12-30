@@ -1,3 +1,10 @@
+## [3.2.4](https://github.com/almerindo/traceability/compare/v3.2.3...v3.2.4) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** remove unused [@sentry](https://github.com/sentry) packages ([6d86937](https://github.com/almerindo/traceability/commit/6d86937ed855554da33fa71aad5be471e2c88fce))
+
 ## [3.2.3](https://github.com/almerindo/traceability/compare/v3.2.2...v3.2.3) (2025-06-30)
 
 
